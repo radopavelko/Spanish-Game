@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Encuentra al ladrón</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Vocabulario en español</p>
+          <h1>Encuentra al ladrón</h1>
+          <p class="subtitle">
+            Voltea todas las cartas hasta encontrar al ladrón.
+          </p>
+        </div>
+        <div class="controls">
+          <button id="newGameBtn" class="primary">Nueva partida</button>
+        </div>
+      </header>
+
+      <section class="stats" aria-live="polite">
+        <div class="stat">
+          <span class="label">Volteos</span>
+          <span id="moves">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Ladrón</span>
+          <span id="found">No</span>
+        </div>
+        <div class="stat">
+          <span class="label">Tiempo</span>
+          <span id="timer">0:00</span>
+        </div>
+      </section>
+
+      <section>
+        <div id="board" class="board" aria-live="polite"></div>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <p id="statusMessage">Elige una carta para empezar.</p>
+      </section>
+
+      <section class="activities" aria-live="polite">
+        <div class="activities-header">
+          <h2>Actividades</h2>
+          <button id="newActivityBtn" class="secondary">Nueva actividad</button>
+        </div>
+        <p id="activityText" class="activity-text">
+          Di en voz alta: casa.
+        </p>
+      </section>
+
+      <footer class="tips">
+        <h2>Consejos</h2>
+        <ul>
+          <li>Di la palabra en voz alta al voltear cada carta.</li>
+          <li>El ladrón está escondido en una sola carta.</li>
+          <li>Reinicia la partida para cambiar el orden.</li>
+        </ul>
+      </footer>
+    </div>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
